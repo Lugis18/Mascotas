@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Gordo",
+        "gender": true,
+        "age": 4,
+        "breed": "Gato gordo",
+        "img_url": "/public/goldo.jpeg",
+        "status": "ADOPTED"
+    },
+    {
+        "name": "Micha",
+        "gender": false,
+        "age": 1,
+        "breed": "Gata atigrada",
+        "img_url": "/public/micho.jpeg",
+        "status": "ADOPTED"
+    },
+    {
+        "name": "Micho",
+        "gender": true,
+        "age": 1,
+        "breed": "Gato naranjoso",
+        "img_url": "/public/micha.jpeg",
+        "status": "ADOPTED"
+    }
+]
